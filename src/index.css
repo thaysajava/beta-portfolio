@@ -12,7 +12,7 @@ body {
   color: #333;
 }
 
-/* HEADER */
+
 .header {
   position: relative;
   width: 100%;
@@ -24,7 +24,7 @@ body {
   overflow: hidden;
 }
 
-/* PERFIL */
+
 .perfil {
   text-align: center;
   color: #fff;
@@ -53,11 +53,13 @@ body {
 .perfil h1 {
   font-size: 2.8rem;
   font-weight: 600;
+  text-shadow: 0 0 10px rgba(94, 146, 177, 0.8);
 }
 
 .perfil p {
   font-size: 1.2rem;
   margin: 10px 0 20px;
+  text-shadow: 0 0 10px rgba(94, 146, 177, 0.8);
 }
 
 .social {
@@ -68,7 +70,7 @@ body {
 
 .social a {
   text-decoration: none;
-  color: #e5829b;
+  color: #bbdeff;
   background: #fff;
   padding: 10px 20px;
   border-radius: 20px;
@@ -78,10 +80,12 @@ body {
 
 .social a:hover {
   transform: translateY(-5px);
-  background: #ffd9df;
+  background-color: #bbdeff;
+  color: #fff;
+  box-shadow: rgba(174, 230, 252, 0.3);
 }
 
-/* MAIN */
+
 main {
   max-width: 1000px;
   margin: auto;
@@ -103,7 +107,7 @@ section h2 {
   line-height: 1.8;
 }
 
-/* CARDS */
+
 .cards {
   display: flex;
   gap: 20px;
@@ -111,20 +115,23 @@ section h2 {
 }
 
 .card {
-  background: #f3dfe4;
-  color: #000000;
+  background: #fff;
+  color: #bbdeff;
   padding: 20px 30px;
   border-radius: 15px;
   font-weight: 500;
   transition: transform 0.3s, box-shadow 0.3s;
+  font-size: 40px;
 }
 
 .card:hover {
+  background-color: #bbdeff;
+  color: #fff;
   transform: translateY(-8px);
-  box-shadow: 0 10px 20px rgba(129, 61, 184, 0.3);
+  box-shadow: 0 10px 20px rgba(174, 230, 252, 0.3);
 }
 
-/* PROJETOS */
+
 .projeto {
   background: #fff;
   border-left: 6px solid #e5829b;
@@ -143,7 +150,7 @@ section h2 {
   margin-bottom: 10px;
 }
 
-/* FOOTER */
+
 footer {
   background: #e5829b;
   color: #fff;
@@ -151,7 +158,7 @@ footer {
   padding: 20px;
 }
 
-/* ANIMAÇÕES */
+
 @keyframes aparecer {
   from { opacity: 0; transform: translateY(-30px); }
   to   { opacity: 1; transform: translateY(0); }
@@ -168,7 +175,7 @@ footer {
   100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0); }
 }
 
-/* RESPONSIVO */
+/* pra deixar responsivo */
 @media (max-width: 768px) {
   .perfil h1 { font-size: 1.8rem; }
   .perfil p  { font-size: 1rem; margin: 8px 0 15px; }
@@ -179,7 +186,7 @@ footer {
   section    { margin-bottom: 50px; }
   section h2 { font-size: 1.4rem; }
   .cards     { gap: 12px; }
-  .card      { padding: 14px 20px; font-size: 0.9rem; }
+  .card      { padding: 14px 20px; font-size: 2.0rem; }
   .projeto   { padding: 18px; }
   .projeto h3 { font-size: 1rem; }
   .projeto p  { font-size: 0.9rem; line-height: 1.6; }

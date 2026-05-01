@@ -19,12 +19,12 @@ export default function App() {
         <section className="habilidades">
           <h2>Conhecimentos</h2>
           <div className="cards">
-            <div className="card"><i className="fa-brands fa-java"></i> Java</div>
-            <div className="card"><i className="fa-brands fa-python"></i> Python</div>
-            <div className="card"><i className="fa-solid fa-database"></i> SQL</div>
-            <div className="card"><i className="fa-solid fa-screwdriver-wrench"></i> Suporte técnico</div>
-            <div className="card"><i className="fa-brands fa-html5"></i> HTML</div>
-            <div className="card"><i className="fa-brands fa-css3-alt"></i> CSS</div>
+            <div className="card"><i className="fa-brands fa-java"></i> </div>
+            <div className="card"><i className="fa-brands fa-python"></i> </div>
+            <div className="card"><i className="fa-solid fa-database"></i> </div>
+            <div className="card"><i className="fa-solid fa-screwdriver-wrench"></i> </div>
+            <div className="card"><i className="fa-brands fa-html5"></i> </div>
+            <div className="card"><i className="fa-brands fa-css3-alt"></i> </div>
           </div>
         </section>
 
@@ -39,7 +39,7 @@ export default function App() {
             </p>
             <div>
               <a href="https://github.com/thaysajava/Gerenciador-de-Estoque" target="_blank" rel="noreferrer">
-                <i className="fa-solid fa-eye" style={{ color: '#75b39b' }}></i>
+                <i className="fa-solid fa-eye" style={{ color: '#bbdeff' }}></i>
               </a>
             </div>
           </div>
@@ -52,7 +52,7 @@ export default function App() {
             </p>
             <div>
               <a href="https://github.com/thaysajava/Automa-o-em-python-de-tarefa-manual" target="_blank" rel="noreferrer">
-                <i className="fa-solid fa-eye" style={{ color: '#75b39b' }}></i>
+                <i className="fa-solid fa-eye" style={{ color: '#bbdeff' }}></i>
               </a>
             </div>
           </div>
@@ -60,7 +60,7 @@ export default function App() {
       </main>
 
       <footer>
-        <p>por Thaysa Marques</p>
+        <p>por Roberta Marques</p>
       </footer>
     </>
   )

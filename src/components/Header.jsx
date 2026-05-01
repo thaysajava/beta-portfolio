@@ -4,7 +4,8 @@ export default function Header() {
   return (
     <header className="header">
 
-      {/* FUNDO ANIMADO */}
+    
+
       <ShaderGradientCanvas
         style={{
           position: 'absolute',
@@ -14,6 +15,10 @@ export default function Header() {
           height: '100%',
           zIndex: 0,
         }}
+
+
+
+
       >
         <ShaderGradient
           animate="on"
@@ -58,15 +63,15 @@ export default function Header() {
         />
       </ShaderGradientCanvas>
 
-      {/* CONTEÚDO */}
+      
       <div className="perfil">
         <div className="foto">
           <img src="/img/Capturar.jpg" alt="eu bonita" />
         </div>
         <h1>
-          <i className="fa-solid fa-code" style={{ color: '#e5829b' }}></i>
+          <i className="fa-solid fa-code" style={{ color: '#bbdeff' }}></i>
           {' '}Roberta Marques{' '}
-          <i className="fa-solid fa-code" style={{ color: '#e5829b' }}></i>
+          <i className="fa-solid fa-code" style={{ color: '#bbdeff' }}></i>
         </h1>
         <p>Desenvolvedora Back-end</p>
         <p><strong>Contatos</strong></p>
@@ -76,6 +81,9 @@ export default function Header() {
           </a>
           <a href="https://github.com/thaysajava" target="_blank" rel="noreferrer">
             <i className="fa-brands fa-github"></i>
+          </a>
+          <a href="https://drive.google.com/file/d/148GHdjLWe_kBgGC61zEwRQUFrgyJ4OT-/view?usp=drive_link" target="_blank" rel="noreferrer">
+            <i className="fa-solid fa-file"></i>
           </a>
         </div>
       </div>
